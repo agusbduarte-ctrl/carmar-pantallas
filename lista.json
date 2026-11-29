@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-11-27 16:36",
+    "generado":  "2026-11-29 15:43",
     "pantallas":  {
                       "1_vacuna":  [
                                        {
@@ -289,19 +289,15 @@
                                          ],
                       "c2_entrada":  [
                                          {
-                                             "f":  "pantallas/c2_entrada/01_promo20_finde.jpg",
-                                             "v":  "6c404576"
-                                         },
-                                         {
-                                             "f":  "pantallas/c2_entrada/02_costilla_novillito.jpg",
+                                             "f":  "pantallas/c2_entrada/01_costilla_novillito.jpg",
                                              "v":  "12f8f901"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/03_despensa.jpg",
+                                             "f":  "pantallas/c2_entrada/02_despensa.jpg",
                                              "v":  "6f63ab3b"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/04_seguinos.jpg",
+                                             "f":  "pantallas/c2_entrada/03_seguinos.jpg",
                                              "v":  "db194078"
                                          }
                                      ]

@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-11-30 11:42",
+    "generado":  "2026-11-30 18:20",
     "pantallas":  {
                       "1_vacuna":  [
                                        {
@@ -289,15 +289,11 @@
                                          ],
                       "c2_entrada":  [
                                          {
-                                             "f":  "pantallas/c2_entrada/01_costilla_novillito.jpg",
-                                             "v":  "12f8f901"
-                                         },
-                                         {
-                                             "f":  "pantallas/c2_entrada/02_despensa.jpg",
+                                             "f":  "pantallas/c2_entrada/01_despensa.jpg",
                                              "v":  "6f63ab3b"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/03_seguinos.jpg",
+                                             "f":  "pantallas/c2_entrada/02_seguinos.jpg",
                                              "v":  "db194078"
                                          }
                                      ]

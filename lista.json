@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-11-30 20:54",
+    "generado":  "2026-11-30 20:59",
     "pantallas":  {
                       "1_vacuna":  [
                                        {
@@ -293,15 +293,19 @@
                                          ],
                       "c2_entrada":  [
                                          {
-                                             "f":  "pantallas/c2_entrada/01_aguja.jpg",
+                                             "f":  "pantallas/c2_entrada/01_descuentos_cumple.jpg",
+                                             "v":  "77e8f7a4"
+                                         },
+                                         {
+                                             "f":  "pantallas/c2_entrada/02_aguja.jpg",
                                              "v":  "d4307b6b"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/02_despensa.jpg",
-                                             "v":  "6f63ab3b"
+                                             "f":  "pantallas/c2_entrada/03_tuya.jpg",
+                                             "v":  "ce4e5cf6"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/03_seguinos.jpg",
+                                             "f":  "pantallas/c2_entrada/04_seguinos.jpg",
                                              "v":  "db194078"
                                          }
                                      ]

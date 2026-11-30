@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-11-30 20:49",
+    "generado":  "2026-11-30 20:54",
     "pantallas":  {
                       "1_vacuna":  [
                                        {
@@ -290,6 +290,10 @@
                                            }
                                        ],
                       "c2_7_por_cajon":  [
+                                             {
+                                                 "f":  "pantallas/c2_7_por_cajon/00_aguja.jpg",
+                                                 "v":  "d751b8c9"
+                                             },
                                              {
                                                  "f":  "pantallas/c2_7_por_cajon/01_cajon.jpg",
                                                  "v":  "f9dd651c"

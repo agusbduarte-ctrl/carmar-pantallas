@@ -119,10 +119,6 @@
                                                 ],
                       "5_promos":  [
                                        {
-                                           "f":  "pantallas/5_promos/00_aguja.jpg",
-                                           "v":  "d751b8c9"
-                                       },
-                                       {
                                            "f":  "pantallas/5_promos/01_jueves.jpg",
                                            "v":  "361aa391"
                                        },
@@ -268,10 +264,6 @@
                                                        }
                                                    ],
                       "c2_6_ofertas":  [
-                                           {
-                                               "f":  "pantallas/c2_6_ofertas/00_aguja.jpg",
-                                               "v":  "d751b8c9"
-                                           },
                                            {
                                                "f":  "pantallas/c2_6_ofertas/01_oferta.jpg",
                                                "v":  "3e11578a"

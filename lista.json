@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-11-30 20:59",
+    "generado":  "2026-12-01 12:11",
     "pantallas":  {
                       "1_vacuna":  [
                                        {
@@ -153,6 +153,40 @@
                                              "v":  "afeed398"
                                          }
                                      ],
+                      "7_ofertas_y_parrilla":  [
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_aguja.jpg",
+                                                       "v":  "d751b8c9"
+                                                   },
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/01_oferta.jpg",
+                                                       "v":  "3e11578a"
+                                                   },
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/02_parrilla_1de3.jpg",
+                                                       "v":  "f931057f"
+                                                   },
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/03_parrilla_2de3.jpg",
+                                                       "v":  "280ab795"
+                                                   },
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/04_parrilla_3de3.jpg",
+                                                       "v":  "0e244292"
+                                                   },
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/05_premium_1de2.jpg",
+                                                       "v":  "ed490e7b"
+                                                   },
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/06_premium_2de2.jpg",
+                                                       "v":  "83e3e44c"
+                                                   },
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/07_jueves.jpg",
+                                                       "v":  "361aa391"
+                                                   }
+                                               ],
                       "c2_1_parrilla_y_premium":  [
                                                       {
                                                           "f":  "pantallas/c2_1_parrilla_y_premium/01_parrilla_1de3.jpg",

@@ -1,10 +1,10 @@
 {
-    "generado":  "2026-12-01 12:11",
+    "generado":  "2026-12-01 12:15",
     "pantallas":  {
                       "1_vacuna":  [
                                        {
                                            "f":  "pantallas/1_vacuna/01_parrilla_1de3.jpg",
-                                           "v":  "f931057f"
+                                           "v":  "0e5413d0"
                                        },
                                        {
                                            "f":  "pantallas/1_vacuna/02_parrilla_2de3.jpg",
@@ -127,11 +127,7 @@
                                            "v":  "41b0e94d"
                                        },
                                        {
-                                           "f":  "pantallas/5_promos/03_oferta.jpg",
-                                           "v":  "3e11578a"
-                                       },
-                                       {
-                                           "f":  "pantallas/5_promos/04_seguinos.jpg",
+                                           "f":  "pantallas/5_promos/03_seguinos.jpg",
                                            "v":  "6cfc1465"
                                        }
                                    ],
@@ -159,38 +155,34 @@
                                                        "v":  "d751b8c9"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/01_oferta.jpg",
-                                                       "v":  "3e11578a"
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/01_parrilla_1de3.jpg",
+                                                       "v":  "0e5413d0"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/02_parrilla_1de3.jpg",
-                                                       "v":  "f931057f"
-                                                   },
-                                                   {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/03_parrilla_2de3.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/02_parrilla_2de3.jpg",
                                                        "v":  "280ab795"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/04_parrilla_3de3.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/03_parrilla_3de3.jpg",
                                                        "v":  "0e244292"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/05_premium_1de2.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/04_premium_1de2.jpg",
                                                        "v":  "ed490e7b"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/06_premium_2de2.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/05_premium_2de2.jpg",
                                                        "v":  "83e3e44c"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/07_jueves.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/06_jueves.jpg",
                                                        "v":  "361aa391"
                                                    }
                                                ],
                       "c2_1_parrilla_y_premium":  [
                                                       {
                                                           "f":  "pantallas/c2_1_parrilla_y_premium/01_parrilla_1de3.jpg",
-                                                          "v":  "f931057f"
+                                                          "v":  "0e5413d0"
                                                       },
                                                       {
                                                           "f":  "pantallas/c2_1_parrilla_y_premium/02_parrilla_2de3.jpg",
@@ -299,19 +291,15 @@
                                                    ],
                       "c2_6_ofertas":  [
                                            {
-                                               "f":  "pantallas/c2_6_ofertas/01_oferta.jpg",
-                                               "v":  "3e11578a"
-                                           },
-                                           {
-                                               "f":  "pantallas/c2_6_ofertas/02_jueves.jpg",
+                                               "f":  "pantallas/c2_6_ofertas/01_jueves.jpg",
                                                "v":  "361aa391"
                                            },
                                            {
-                                               "f":  "pantallas/c2_6_ofertas/03_tuya.jpg",
+                                               "f":  "pantallas/c2_6_ofertas/02_tuya.jpg",
                                                "v":  "41b0e94d"
                                            },
                                            {
-                                               "f":  "pantallas/c2_6_ofertas/04_seguinos.jpg",
+                                               "f":  "pantallas/c2_6_ofertas/03_seguinos.jpg",
                                                "v":  "6cfc1465"
                                            }
                                        ],

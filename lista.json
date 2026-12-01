@@ -1,48 +1,6 @@
 {
-    "generado":  "2026-12-01 12:15",
+    "generado":  "2026-12-01 17:40",
     "pantallas":  {
-                      "1_vacuna":  [
-                                       {
-                                           "f":  "pantallas/1_vacuna/01_parrilla_1de3.jpg",
-                                           "v":  "0e5413d0"
-                                       },
-                                       {
-                                           "f":  "pantallas/1_vacuna/02_parrilla_2de3.jpg",
-                                           "v":  "280ab795"
-                                       },
-                                       {
-                                           "f":  "pantallas/1_vacuna/03_parrilla_3de3.jpg",
-                                           "v":  "0e244292"
-                                       },
-                                       {
-                                           "f":  "pantallas/1_vacuna/04_premium_1de2.jpg",
-                                           "v":  "ed490e7b"
-                                       },
-                                       {
-                                           "f":  "pantallas/1_vacuna/05_premium_2de2.jpg",
-                                           "v":  "83e3e44c"
-                                       },
-                                       {
-                                           "f":  "pantallas/1_vacuna/06_ternera_1de4.jpg",
-                                           "v":  "ba581c31"
-                                       },
-                                       {
-                                           "f":  "pantallas/1_vacuna/07_ternera_2de4.jpg",
-                                           "v":  "e07b7ed4"
-                                       },
-                                       {
-                                           "f":  "pantallas/1_vacuna/08_ternera_3de4.jpg",
-                                           "v":  "46df9e27"
-                                       },
-                                       {
-                                           "f":  "pantallas/1_vacuna/09_ternera_4de4.jpg",
-                                           "v":  "906750ee"
-                                       },
-                                       {
-                                           "f":  "pantallas/1_vacuna/10_mayor.jpg",
-                                           "v":  "26d77fc1"
-                                       }
-                                   ],
                       "2_cerdo_y_menudencias":  [
                                                     {
                                                         "f":  "pantallas/2_cerdo_y_menudencias/01_cerdo_1de3.jpg",
@@ -63,6 +21,22 @@
                                                     {
                                                         "f":  "pantallas/2_cerdo_y_menudencias/05_menudencias_2de2.jpg",
                                                         "v":  "8f95e723"
+                                                    },
+                                                    {
+                                                        "f":  "pantallas/2_cerdo_y_menudencias/06_pescados_1de4.jpg",
+                                                        "v":  "4e19145d"
+                                                    },
+                                                    {
+                                                        "f":  "pantallas/2_cerdo_y_menudencias/07_pescados_2de4.jpg",
+                                                        "v":  "972f5753"
+                                                    },
+                                                    {
+                                                        "f":  "pantallas/2_cerdo_y_menudencias/08_pescados_3de4.jpg",
+                                                        "v":  "4041c3e2"
+                                                    },
+                                                    {
+                                                        "f":  "pantallas/2_cerdo_y_menudencias/09_pescados_4de4.jpg",
+                                                        "v":  "afeed398"
                                                     }
                                                 ],
                       "3_pollo_y_milanesas":  [
@@ -117,38 +91,6 @@
                                                         "v":  "b6cb21a6"
                                                     }
                                                 ],
-                      "5_promos":  [
-                                       {
-                                           "f":  "pantallas/5_promos/01_jueves.jpg",
-                                           "v":  "361aa391"
-                                       },
-                                       {
-                                           "f":  "pantallas/5_promos/02_tuya.jpg",
-                                           "v":  "41b0e94d"
-                                       },
-                                       {
-                                           "f":  "pantallas/5_promos/03_seguinos.jpg",
-                                           "v":  "6cfc1465"
-                                       }
-                                   ],
-                      "6_pescados":  [
-                                         {
-                                             "f":  "pantallas/6_pescados/01_pescados_1de4.jpg",
-                                             "v":  "4e19145d"
-                                         },
-                                         {
-                                             "f":  "pantallas/6_pescados/02_pescados_2de4.jpg",
-                                             "v":  "972f5753"
-                                         },
-                                         {
-                                             "f":  "pantallas/6_pescados/03_pescados_3de4.jpg",
-                                             "v":  "4041c3e2"
-                                         },
-                                         {
-                                             "f":  "pantallas/6_pescados/04_pescados_4de4.jpg",
-                                             "v":  "afeed398"
-                                         }
-                                     ],
                       "7_ofertas_y_parrilla":  [
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/00_aguja.jpg",
@@ -176,9 +118,39 @@
                                                    },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/06_jueves.jpg",
-                                                       "v":  "361aa391"
+                                                       "v":  "74c26f40"
+                                                   },
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/07_tuya.jpg",
+                                                       "v":  "41b0e94d"
+                                                   },
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/08_seguinos.jpg",
+                                                       "v":  "6cfc1465"
                                                    }
                                                ],
+                      "8_ternera_y_mayor":  [
+                                                {
+                                                    "f":  "pantallas/8_ternera_y_mayor/01_ternera_1de4.jpg",
+                                                    "v":  "ba581c31"
+                                                },
+                                                {
+                                                    "f":  "pantallas/8_ternera_y_mayor/02_ternera_2de4.jpg",
+                                                    "v":  "e07b7ed4"
+                                                },
+                                                {
+                                                    "f":  "pantallas/8_ternera_y_mayor/03_ternera_3de4.jpg",
+                                                    "v":  "46df9e27"
+                                                },
+                                                {
+                                                    "f":  "pantallas/8_ternera_y_mayor/04_ternera_4de4.jpg",
+                                                    "v":  "906750ee"
+                                                },
+                                                {
+                                                    "f":  "pantallas/8_ternera_y_mayor/05_mayor.jpg",
+                                                    "v":  "26d77fc1"
+                                                }
+                                            ],
                       "c2_1_parrilla_y_premium":  [
                                                       {
                                                           "f":  "pantallas/c2_1_parrilla_y_premium/01_parrilla_1de3.jpg",

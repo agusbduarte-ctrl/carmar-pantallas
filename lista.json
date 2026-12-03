@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-03 08:47",
+    "generado":  "2026-12-03 09:09",
     "pantallas":  {
                       "2_cerdo_y_menudencias":  [
                                                     {
@@ -272,10 +272,6 @@
                                            }
                                        ],
                       "c2_7_por_cajon":  [
-                                             {
-                                                 "f":  "pantallas/c2_7_por_cajon/00_jueves.jpg",
-                                                 "v":  "74c26f40"
-                                             },
                                              {
                                                  "f":  "pantallas/c2_7_por_cajon/01_cajon.jpg",
                                                  "v":  "f9dd651c"

@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-03 09:46",
+    "generado":  "2026-12-03 11:35",
     "pantallas":  {
                       "2_cerdo_y_menudencias":  [
                                                     {
@@ -92,10 +92,6 @@
                                                     }
                                                 ],
                       "7_ofertas_y_parrilla":  [
-                                                   {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_jueves.jpg",
-                                                       "v":  "31ca817e"
-                                                   },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/01_parrilla_1de3.jpg",
                                                        "v":  "0e5413d0"
@@ -279,6 +275,10 @@
                                              {
                                                  "f":  "pantallas/c2_7_por_cajon/00_jueves.jpg",
                                                  "v":  "31ca817e"
+                                             },
+                                             {
+                                                 "f":  "pantallas/c2_7_por_cajon/01_cajon.jpg",
+                                                 "v":  "f9dd651c"
                                              }
                                          ],
                       "c2_entrada":  [

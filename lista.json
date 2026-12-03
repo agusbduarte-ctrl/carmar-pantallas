@@ -1,6 +1,16 @@
 {
-    "generado":  "2026-12-03 11:38",
+    "generado":  "2026-12-03 11:40",
     "pantallas":  {
+                      "1_pollo_por_cajon":  [
+                                                {
+                                                    "f":  "pantallas/1_pollo_por_cajon/00_jueves.jpg",
+                                                    "v":  "31ca817e"
+                                                },
+                                                {
+                                                    "f":  "pantallas/1_pollo_por_cajon/01_cajon.jpg",
+                                                    "v":  "f9dd651c"
+                                                }
+                                            ],
                       "2_cerdo_y_menudencias":  [
                                                     {
                                                         "f":  "pantallas/2_cerdo_y_menudencias/01_cerdo_1de3.jpg",
@@ -273,12 +283,24 @@
                                        ],
                       "c2_7_por_cajon":  [
                                              {
-                                                 "f":  "pantallas/c2_7_por_cajon/00_jueves.jpg",
-                                                 "v":  "31ca817e"
+                                                 "f":  "pantallas/c2_7_por_cajon/01_parrilla_1de3.jpg",
+                                                 "v":  "0e5413d0"
                                              },
                                              {
-                                                 "f":  "pantallas/c2_7_por_cajon/01_cajon.jpg",
-                                                 "v":  "f9dd651c"
+                                                 "f":  "pantallas/c2_7_por_cajon/02_parrilla_2de3.jpg",
+                                                 "v":  "280ab795"
+                                             },
+                                             {
+                                                 "f":  "pantallas/c2_7_por_cajon/03_parrilla_3de3.jpg",
+                                                 "v":  "0e244292"
+                                             },
+                                             {
+                                                 "f":  "pantallas/c2_7_por_cajon/04_premium_1de2.jpg",
+                                                 "v":  "ed490e7b"
+                                             },
+                                             {
+                                                 "f":  "pantallas/c2_7_por_cajon/05_premium_2de2.jpg",
+                                                 "v":  "83e3e44c"
                                              }
                                          ],
                       "c2_entrada":  [

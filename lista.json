@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-03 09:10",
+    "generado":  "2026-12-03 09:13",
     "pantallas":  {
                       "2_cerdo_y_menudencias":  [
                                                     {
@@ -92,6 +92,10 @@
                                                     }
                                                 ],
                       "7_ofertas_y_parrilla":  [
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_jueves.jpg",
+                                                       "v":  "31ca817e"
+                                                   },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/01_parrilla_1de3.jpg",
                                                        "v":  "0e5413d0"

@@ -1,10 +1,10 @@
 {
-    "generado":  "2026-12-03 11:42",
+    "generado":  "2026-12-03 19:41",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
                                                     "f":  "pantallas/1_pollo_por_cajon/00_jueves.jpg",
-                                                    "v":  "31ca817e"
+                                                    "v":  "08697c54"
                                                 },
                                                 {
                                                     "f":  "pantallas/1_pollo_por_cajon/01_cajon.jpg",
@@ -104,7 +104,7 @@
                       "7_ofertas_y_parrilla":  [
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/00_jueves.jpg",
-                                                       "v":  "31ca817e"
+                                                       "v":  "08697c54"
                                                    },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/01_parrilla_1de3.jpg",
@@ -270,7 +270,7 @@
                       "c2_6_ofertas":  [
                                            {
                                                "f":  "pantallas/c2_6_ofertas/01_jueves.jpg",
-                                               "v":  "361aa391"
+                                               "v":  "5384799a"
                                            },
                                            {
                                                "f":  "pantallas/c2_6_ofertas/02_tuya.jpg",
@@ -284,7 +284,7 @@
                       "c2_7_por_cajon":  [
                                              {
                                                  "f":  "pantallas/c2_7_por_cajon/00_jueves.jpg",
-                                                 "v":  "31ca817e"
+                                                 "v":  "08697c54"
                                              }
                                          ],
                       "c2_entrada":  [

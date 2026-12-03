@@ -273,11 +273,19 @@
                                        ],
                       "c2_7_por_cajon":  [
                                              {
+                                                 "f":  "pantallas/c2_7_por_cajon/00_jueves.jpg",
+                                                 "v":  "74c26f40"
+                                             },
+                                             {
                                                  "f":  "pantallas/c2_7_por_cajon/01_cajon.jpg",
                                                  "v":  "f9dd651c"
                                              }
                                          ],
                       "c2_entrada":  [
+                                         {
+                                             "f":  "pantallas/c2_entrada/00_jueves.jpg",
+                                             "v":  "d4f84720"
+                                         },
                                          {
                                              "f":  "pantallas/c2_entrada/01_descuentos_cumple.jpg",
                                              "v":  "77e8f7a4"

@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-03 11:35",
+    "generado":  "2026-12-03 11:38",
     "pantallas":  {
                       "2_cerdo_y_menudencias":  [
                                                     {
@@ -93,6 +93,10 @@
                                                 ],
                       "7_ofertas_y_parrilla":  [
                                                    {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_jueves.jpg",
+                                                       "v":  "31ca817e"
+                                                   },
+                                                   {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/01_parrilla_1de3.jpg",
                                                        "v":  "0e5413d0"
                                                    },
@@ -113,15 +117,11 @@
                                                        "v":  "83e3e44c"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/06_jueves.jpg",
-                                                       "v":  "74c26f40"
-                                                   },
-                                                   {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/07_tuya.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/06_tuya.jpg",
                                                        "v":  "41b0e94d"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/08_seguinos.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/07_seguinos.jpg",
                                                        "v":  "6cfc1465"
                                                    }
                                                ],

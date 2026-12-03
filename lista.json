@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-03 11:40",
+    "generado":  "2026-12-03 11:42",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -283,24 +283,8 @@
                                        ],
                       "c2_7_por_cajon":  [
                                              {
-                                                 "f":  "pantallas/c2_7_por_cajon/01_parrilla_1de3.jpg",
-                                                 "v":  "0e5413d0"
-                                             },
-                                             {
-                                                 "f":  "pantallas/c2_7_por_cajon/02_parrilla_2de3.jpg",
-                                                 "v":  "280ab795"
-                                             },
-                                             {
-                                                 "f":  "pantallas/c2_7_por_cajon/03_parrilla_3de3.jpg",
-                                                 "v":  "0e244292"
-                                             },
-                                             {
-                                                 "f":  "pantallas/c2_7_por_cajon/04_premium_1de2.jpg",
-                                                 "v":  "ed490e7b"
-                                             },
-                                             {
-                                                 "f":  "pantallas/c2_7_por_cajon/05_premium_2de2.jpg",
-                                                 "v":  "83e3e44c"
+                                                 "f":  "pantallas/c2_7_por_cajon/00_jueves.jpg",
+                                                 "v":  "31ca817e"
                                              }
                                          ],
                       "c2_entrada":  [

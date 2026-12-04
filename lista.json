@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-04 08:02",
+    "generado":  "2026-12-04 19:13",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -281,12 +281,12 @@
                                          ],
                       "c2_entrada":  [
                                          {
-                                             "f":  "pantallas/c2_entrada/02_sorteo_asado.jpg",
-                                             "v":  "cdc1ae69"
+                                             "f":  "pantallas/c2_entrada/01_tuya.jpg",
+                                             "v":  "ce4e5cf6"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/03_juego_patas_muslo.jpg",
-                                             "v":  "ef9e9288"
+                                             "f":  "pantallas/c2_entrada/02_seguinos.jpg",
+                                             "v":  "db194078"
                                          }
                                      ]
                   }

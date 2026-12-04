@@ -1,11 +1,7 @@
 {
-    "generado":  "2026-12-03 19:41",
+    "generado":  "2026-12-04 08:01",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
-                                                {
-                                                    "f":  "pantallas/1_pollo_por_cajon/00_jueves.jpg",
-                                                    "v":  "08697c54"
-                                                },
                                                 {
                                                     "f":  "pantallas/1_pollo_por_cajon/01_cajon.jpg",
                                                     "v":  "f9dd651c"
@@ -102,10 +98,6 @@
                                                     }
                                                 ],
                       "7_ofertas_y_parrilla":  [
-                                                   {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_jueves.jpg",
-                                                       "v":  "08697c54"
-                                                   },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/01_parrilla_1de3.jpg",
                                                        "v":  "0e5413d0"
@@ -283,15 +275,27 @@
                                        ],
                       "c2_7_por_cajon":  [
                                              {
-                                                 "f":  "pantallas/c2_7_por_cajon/00_jueves.jpg",
-                                                 "v":  "08697c54"
+                                                 "f":  "pantallas/c2_7_por_cajon/01_parrilla_1de3.jpg",
+                                                 "v":  "0e5413d0"
+                                             },
+                                             {
+                                                 "f":  "pantallas/c2_7_por_cajon/02_parrilla_2de3.jpg",
+                                                 "v":  "280ab795"
+                                             },
+                                             {
+                                                 "f":  "pantallas/c2_7_por_cajon/03_parrilla_3de3.jpg",
+                                                 "v":  "0e244292"
+                                             },
+                                             {
+                                                 "f":  "pantallas/c2_7_por_cajon/04_premium_1de2.jpg",
+                                                 "v":  "ed490e7b"
+                                             },
+                                             {
+                                                 "f":  "pantallas/c2_7_por_cajon/05_premium_2de2.jpg",
+                                                 "v":  "83e3e44c"
                                              }
                                          ],
                       "c2_entrada":  [
-                                         {
-                                             "f":  "pantallas/c2_entrada/01_descuentos_hoy.jpg",
-                                             "v":  "9cffd79b"
-                                         },
                                          {
                                              "f":  "pantallas/c2_entrada/02_sorteo_asado.jpg",
                                              "v":  "cdc1ae69"

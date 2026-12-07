@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-04 19:13",
+    "generado":  "2026-12-07 18:10",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -280,6 +280,10 @@
                                              }
                                          ],
                       "c2_entrada":  [
+                                         {
+                                             "f":  "pantallas/c2_entrada/00_feriado_0812.jpg",
+                                             "v":  "91d37c85"
+                                         },
                                          {
                                              "f":  "pantallas/c2_entrada/01_tuya.jpg",
                                              "v":  "ce4e5cf6"

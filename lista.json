@@ -1,13 +1,21 @@
 {
-    "generado":  "2026-12-07 18:10",
+    "generado":  "2026-12-07 18:18",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
+                                                {
+                                                    "f":  "pantallas/1_pollo_por_cajon/00_feriado_0812.jpg",
+                                                    "v":  "86aac7ab"
+                                                },
                                                 {
                                                     "f":  "pantallas/1_pollo_por_cajon/01_cajon.jpg",
                                                     "v":  "f9dd651c"
                                                 }
                                             ],
                       "2_cerdo_y_menudencias":  [
+                                                    {
+                                                        "f":  "pantallas/2_cerdo_y_menudencias/00_feriado_0812.jpg",
+                                                        "v":  "86aac7ab"
+                                                    },
                                                     {
                                                         "f":  "pantallas/2_cerdo_y_menudencias/01_cerdo_1de3.jpg",
                                                         "v":  "520a598e"
@@ -47,6 +55,10 @@
                                                 ],
                       "3_pollo_y_milanesas":  [
                                                   {
+                                                      "f":  "pantallas/3_pollo_y_milanesas/00_feriado_0812.jpg",
+                                                      "v":  "86aac7ab"
+                                                  },
+                                                  {
                                                       "f":  "pantallas/3_pollo_y_milanesas/01_pollo_1de2.jpg",
                                                       "v":  "51f9eccd"
                                                   },
@@ -73,6 +85,10 @@
                                               ],
                       "4_chorizos_y_rellenos":  [
                                                     {
+                                                        "f":  "pantallas/4_chorizos_y_rellenos/00_feriado_0812.jpg",
+                                                        "v":  "86aac7ab"
+                                                    },
+                                                    {
                                                         "f":  "pantallas/4_chorizos_y_rellenos/01_chorizos_1de3.jpg",
                                                         "v":  "a5981ba3"
                                                     },
@@ -98,6 +114,10 @@
                                                     }
                                                 ],
                       "7_ofertas_y_parrilla":  [
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_feriado_0812.jpg",
+                                                       "v":  "86aac7ab"
+                                                   },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/01_parrilla_1de3.jpg",
                                                        "v":  "0e5413d0"
@@ -128,6 +148,10 @@
                                                    }
                                                ],
                       "8_ternera_y_mayor":  [
+                                                {
+                                                    "f":  "pantallas/8_ternera_y_mayor/00_feriado_0812.jpg",
+                                                    "v":  "86aac7ab"
+                                                },
                                                 {
                                                     "f":  "pantallas/8_ternera_y_mayor/01_ternera_1de4.jpg",
                                                     "v":  "ba581c31"

@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-09 19:36",
+    "generado":  "2026-12-09 19:41",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -285,15 +285,19 @@
                                          ],
                       "c2_entrada":  [
                                          {
-                                             "f":  "pantallas/c2_entrada/00b_horario_verano.jpg",
+                                             "f":  "pantallas/c2_entrada/01_despensa.jpg",
+                                             "v":  "2fcad7a9"
+                                         },
+                                         {
+                                             "f":  "pantallas/c2_entrada/02_hogar.jpg",
+                                             "v":  "c2474fac"
+                                         },
+                                         {
+                                             "f":  "pantallas/c2_entrada/03_horario_verano.jpg",
                                              "v":  "37b980c9"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/01_tuya.jpg",
-                                             "v":  "ce4e5cf6"
-                                         },
-                                         {
-                                             "f":  "pantallas/c2_entrada/02_seguinos.jpg",
+                                             "f":  "pantallas/c2_entrada/04_seguinos.jpg",
                                              "v":  "db194078"
                                          }
                                      ]

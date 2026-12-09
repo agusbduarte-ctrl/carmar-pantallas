@@ -1,21 +1,13 @@
 {
-    "generado":  "2026-12-07 21:24",
+    "generado":  "2026-12-09 19:36",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
-                                                {
-                                                    "f":  "pantallas/1_pollo_por_cajon/00_feriado_0812.jpg",
-                                                    "v":  "86aac7ab"
-                                                },
                                                 {
                                                     "f":  "pantallas/1_pollo_por_cajon/01_cajon.jpg",
                                                     "v":  "f9dd651c"
                                                 }
                                             ],
                       "2_cerdo_y_menudencias":  [
-                                                    {
-                                                        "f":  "pantallas/2_cerdo_y_menudencias/00_feriado_0812.jpg",
-                                                        "v":  "86aac7ab"
-                                                    },
                                                     {
                                                         "f":  "pantallas/2_cerdo_y_menudencias/01_cerdo_1de3.jpg",
                                                         "v":  "520a598e"
@@ -55,10 +47,6 @@
                                                 ],
                       "3_pollo_y_milanesas":  [
                                                   {
-                                                      "f":  "pantallas/3_pollo_y_milanesas/00_feriado_0812.jpg",
-                                                      "v":  "86aac7ab"
-                                                  },
-                                                  {
                                                       "f":  "pantallas/3_pollo_y_milanesas/01_pollo_1de2.jpg",
                                                       "v":  "51f9eccd"
                                                   },
@@ -84,10 +72,6 @@
                                                   }
                                               ],
                       "4_chorizos_y_rellenos":  [
-                                                    {
-                                                        "f":  "pantallas/4_chorizos_y_rellenos/00_feriado_0812.jpg",
-                                                        "v":  "86aac7ab"
-                                                    },
                                                     {
                                                         "f":  "pantallas/4_chorizos_y_rellenos/01_chorizos_1de3.jpg",
                                                         "v":  "a5981ba3"
@@ -115,43 +99,39 @@
                                                 ],
                       "7_ofertas_y_parrilla":  [
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_feriado_0812.jpg",
-                                                       "v":  "86aac7ab"
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/01_jueves.jpg",
+                                                       "v":  "fb7c64ba"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/01_parrilla_1de3.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/02_parrilla_1de3.jpg",
                                                        "v":  "0e5413d0"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/02_parrilla_2de3.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/03_parrilla_2de3.jpg",
                                                        "v":  "280ab795"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/03_parrilla_3de3.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/04_parrilla_3de3.jpg",
                                                        "v":  "0e244292"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/04_premium_1de2.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/05_premium_1de2.jpg",
                                                        "v":  "ed490e7b"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/05_premium_2de2.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/06_premium_2de2.jpg",
                                                        "v":  "83e3e44c"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/06_tuya.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/07_tuya.jpg",
                                                        "v":  "41b0e94d"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/07_seguinos.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/08_seguinos.jpg",
                                                        "v":  "6cfc1465"
                                                    }
                                                ],
                       "8_ternera_y_mayor":  [
-                                                {
-                                                    "f":  "pantallas/8_ternera_y_mayor/00_feriado_0812.jpg",
-                                                    "v":  "86aac7ab"
-                                                },
                                                 {
                                                     "f":  "pantallas/8_ternera_y_mayor/01_ternera_1de4.jpg",
                                                     "v":  "ba581c31"
@@ -304,10 +284,6 @@
                                              }
                                          ],
                       "c2_entrada":  [
-                                         {
-                                             "f":  "pantallas/c2_entrada/00_feriado_0812.jpg",
-                                             "v":  "91d37c85"
-                                         },
                                          {
                                              "f":  "pantallas/c2_entrada/00b_horario_verano.jpg",
                                              "v":  "37b980c9"

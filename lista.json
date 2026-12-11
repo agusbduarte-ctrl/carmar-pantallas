@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-11 08:59",
+    "generado":  "2026-12-11 17:20",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -102,6 +102,10 @@
                                                     }
                                                 ],
                       "7_ofertas_y_parrilla":  [
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_oferta_aguja.jpg",
+                                                       "v":  "aaaa7e77"
+                                                   },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/01z_horario_verano.jpg",
                                                        "v":  "eeff63cd"
@@ -269,6 +273,10 @@
                                                    ],
                       "c2_6_ofertas":  [
                                            {
+                                               "f":  "pantallas/c2_6_ofertas/00_oferta_aguja.jpg",
+                                               "v":  "aaaa7e77"
+                                           },
+                                           {
                                                "f":  "pantallas/c2_6_ofertas/02_tuya.jpg",
                                                "v":  "41b0e94d"
                                            },
@@ -285,12 +293,12 @@
                                          ],
                       "c2_entrada":  [
                                          {
-                                             "f":  "pantallas/c2_entrada/01_hogar.jpg",
-                                             "v":  "c2474fac"
+                                             "f":  "pantallas/c2_entrada/00_oferta_aguja.jpg",
+                                             "v":  "5edb6ec4"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/02_oferta_gaseosas.jpg",
-                                             "v":  "27d1b878"
+                                             "f":  "pantallas/c2_entrada/01_hogar.jpg",
+                                             "v":  "c2474fac"
                                          },
                                          {
                                              "f":  "pantallas/c2_entrada/03_horario_verano.jpg",

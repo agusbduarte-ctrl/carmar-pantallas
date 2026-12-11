@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-11 17:20",
+    "generado":  "2026-12-11 17:21",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -105,6 +105,10 @@
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/00_oferta_aguja.jpg",
                                                        "v":  "aaaa7e77"
+                                                   },
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_oferta_marucha.jpg",
+                                                       "v":  "739b230c"
                                                    },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/01z_horario_verano.jpg",
@@ -275,6 +279,10 @@
                                            {
                                                "f":  "pantallas/c2_6_ofertas/00_oferta_aguja.jpg",
                                                "v":  "aaaa7e77"
+                                           },
+                                           {
+                                               "f":  "pantallas/c2_6_ofertas/00_oferta_marucha.jpg",
+                                               "v":  "739b230c"
                                            },
                                            {
                                                "f":  "pantallas/c2_6_ofertas/02_tuya.jpg",

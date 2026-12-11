@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-11 08:56",
+    "generado":  "2026-12-11 08:58",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -102,10 +102,6 @@
                                                     }
                                                 ],
                       "7_ofertas_y_parrilla":  [
-                                                   {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/01_jueves.jpg",
-                                                       "v":  "75a481d1"
-                                                   },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/01z_horario_verano.jpg",
                                                        "v":  "eeff63cd"

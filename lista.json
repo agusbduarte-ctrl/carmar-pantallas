@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-11 17:21",
+    "generado":  "2026-12-11 17:24",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -305,8 +305,8 @@
                                              "v":  "5edb6ec4"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/01_hogar.jpg",
-                                             "v":  "c2474fac"
+                                             "f":  "pantallas/c2_entrada/00_oferta_marucha.jpg",
+                                             "v":  "41df78ef"
                                          },
                                          {
                                              "f":  "pantallas/c2_entrada/03_horario_verano.jpg",

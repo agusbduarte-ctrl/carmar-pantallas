@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-11 17:24",
+    "generado":  "2026-12-14 21:22",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -10,15 +10,15 @@
                       "2_cerdo_y_menudencias":  [
                                                     {
                                                         "f":  "pantallas/2_cerdo_y_menudencias/01_cerdo_1de3.jpg",
-                                                        "v":  "520a598e"
+                                                        "v":  "9fe6ceb2"
                                                     },
                                                     {
                                                         "f":  "pantallas/2_cerdo_y_menudencias/02_cerdo_2de3.jpg",
-                                                        "v":  "87d8f76a"
+                                                        "v":  "9a0f9be8"
                                                     },
                                                     {
                                                         "f":  "pantallas/2_cerdo_y_menudencias/03_cerdo_3de3.jpg",
-                                                        "v":  "a9c281df"
+                                                        "v":  "6539f962"
                                                     },
                                                     {
                                                         "f":  "pantallas/2_cerdo_y_menudencias/04_menudencias_1de2.jpg",
@@ -27,22 +27,6 @@
                                                     {
                                                         "f":  "pantallas/2_cerdo_y_menudencias/05_menudencias_2de2.jpg",
                                                         "v":  "8f95e723"
-                                                    },
-                                                    {
-                                                        "f":  "pantallas/2_cerdo_y_menudencias/06_pescados_1de4.jpg",
-                                                        "v":  "4e19145d"
-                                                    },
-                                                    {
-                                                        "f":  "pantallas/2_cerdo_y_menudencias/07_pescados_2de4.jpg",
-                                                        "v":  "972f5753"
-                                                    },
-                                                    {
-                                                        "f":  "pantallas/2_cerdo_y_menudencias/08_pescados_3de4.jpg",
-                                                        "v":  "4041c3e2"
-                                                    },
-                                                    {
-                                                        "f":  "pantallas/2_cerdo_y_menudencias/09_pescados_4de4.jpg",
-                                                        "v":  "afeed398"
                                                     }
                                                 ],
                       "3_pollo_y_milanesas":  [
@@ -159,10 +143,6 @@
                                                 {
                                                     "f":  "pantallas/8_ternera_y_mayor/04_ternera_4de4.jpg",
                                                     "v":  "906750ee"
-                                                },
-                                                {
-                                                    "f":  "pantallas/8_ternera_y_mayor/05_mayor.jpg",
-                                                    "v":  "26d77fc1"
                                                 }
                                             ],
                       "c2_1_parrilla_y_premium":  [
@@ -212,15 +192,15 @@
                       "c2_3_cerdo_y_menudencias":  [
                                                        {
                                                            "f":  "pantallas/c2_3_cerdo_y_menudencias/01_cerdo_1de3.jpg",
-                                                           "v":  "520a598e"
+                                                           "v":  "9fe6ceb2"
                                                        },
                                                        {
                                                            "f":  "pantallas/c2_3_cerdo_y_menudencias/02_cerdo_2de3.jpg",
-                                                           "v":  "074ce4ca"
+                                                           "v":  "f544441c"
                                                        },
                                                        {
                                                            "f":  "pantallas/c2_3_cerdo_y_menudencias/03_cerdo_3de3.jpg",
-                                                           "v":  "4fa603c2"
+                                                           "v":  "1a4159ec"
                                                        },
                                                        {
                                                            "f":  "pantallas/c2_3_cerdo_y_menudencias/04_menudencias_1de2.jpg",

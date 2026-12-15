@@ -1,10 +1,11 @@
 {
-    "generado":  "2026-12-15 01:38",
+    "generado":  "2026-12-15 01:39",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
                                                     "f":  "pantallas/1_pollo_por_cajon/00_jueves_de_carne__jue.jpg",
-                                                    "v":  "fea98380"
+                                                    "v":  "fea98380",
+                                                    "d":  "4"
                                                 },
                                                 {
                                                     "f":  "pantallas/1_pollo_por_cajon/01_cajon.jpg",
@@ -88,7 +89,8 @@
                       "7_ofertas_y_parrilla":  [
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/00_jueves_de_carne__jue.jpg",
-                                                       "v":  "fea98380"
+                                                       "v":  "fea98380",
+                                                       "d":  "4"
                                                    },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/00_oferta_aguja.jpg",
@@ -280,7 +282,8 @@
                       "c2_7_por_cajon":  [
                                              {
                                                  "f":  "pantallas/c2_7_por_cajon/00_jueves_de_carne__jue.jpg",
-                                                 "v":  "fea98380"
+                                                 "v":  "fea98380",
+                                                 "d":  "4"
                                              },
                                              {
                                                  "f":  "pantallas/c2_7_por_cajon/01_cajon.jpg",
@@ -290,7 +293,8 @@
                       "c2_entrada":  [
                                          {
                                              "f":  "pantallas/c2_entrada/00_jueves_de_carne__jue.jpg",
-                                             "v":  "eece7cd2"
+                                             "v":  "eece7cd2",
+                                             "d":  "4"
                                          },
                                          {
                                              "f":  "pantallas/c2_entrada/00_oferta_aguja.jpg",
@@ -302,7 +306,8 @@
                                          },
                                          {
                                              "f":  "pantallas/c2_entrada/03_horario_verano__lun-mar-mie-vie-sab-dom.jpg",
-                                             "v":  "37b980c9"
+                                             "v":  "37b980c9",
+                                             "d":  "123560"
                                          },
                                          {
                                              "f":  "pantallas/c2_entrada/04_seguinos.jpg",

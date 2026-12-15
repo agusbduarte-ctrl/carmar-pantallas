@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-15 09:37",
+    "generado":  "2026-12-15 11:23",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -317,6 +317,48 @@
                                              "f":  "pantallas/c2_entrada/04_seguinos.jpg",
                                              "v":  "db194078"
                                          }
-                                     ]
+                                     ],
+                      "c2_f1_quesos":  [
+                                           {
+                                               "f":  "pantallas/c2_f1_quesos/01_tuya.jpg",
+                                               "v":  "41b0e94d"
+                                           },
+                                           {
+                                               "f":  "pantallas/c2_f1_quesos/02_horario_verano.jpg",
+                                               "v":  "eeff63cd"
+                                           },
+                                           {
+                                               "f":  "pantallas/c2_f1_quesos/03_seguinos.jpg",
+                                               "v":  "6cfc1465"
+                                           }
+                                       ],
+                      "c2_f2_ofertas":  [
+                                            {
+                                                "f":  "pantallas/c2_f2_ofertas/01_tuya.jpg",
+                                                "v":  "41b0e94d"
+                                            },
+                                            {
+                                                "f":  "pantallas/c2_f2_ofertas/02_horario_verano.jpg",
+                                                "v":  "eeff63cd"
+                                            },
+                                            {
+                                                "f":  "pantallas/c2_f2_ofertas/03_seguinos.jpg",
+                                                "v":  "6cfc1465"
+                                            }
+                                        ],
+                      "c2_f3_fiambres":  [
+                                             {
+                                                 "f":  "pantallas/c2_f3_fiambres/01_tuya.jpg",
+                                                 "v":  "41b0e94d"
+                                             },
+                                             {
+                                                 "f":  "pantallas/c2_f3_fiambres/02_horario_verano.jpg",
+                                                 "v":  "eeff63cd"
+                                             },
+                                             {
+                                                 "f":  "pantallas/c2_f3_fiambres/03_seguinos.jpg",
+                                                 "v":  "6cfc1465"
+                                             }
+                                         ]
                   }
 }

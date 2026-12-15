@@ -7,7 +7,7 @@
 <style>
   html, body { margin: 0; height: 100%; background: #000; overflow: hidden; cursor: none; }
   .capa { position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-          object-fit: contain; opacity: 0; transition: opacity .6s; }
+          object-fit: contain; opacity: 0; transition: opacity .6s; background: #000; }
   .capa.ver { opacity: 1; }
   #ayuda { display: none; color: #fff; font: 28px/1.5 Arial, sans-serif; padding: 40px; cursor: auto; }
   #ayuda a { color: #ffd34d; }
@@ -16,14 +16,17 @@
 <body>
 <img id="a" class="capa" alt="">
 <img id="b" class="capa" alt="">
+<video id="v" class="capa" muted playsinline preload="auto"></video>
 <div id="ayuda"></div>
 <script>
 // Reproductor de las pantallas de Carmar. Uso: index.html?p=1_vacuna
 // Opcionales: &s=8 segundos por imagen · &g=90|180|270 girar · &r=1080 imágenes livianas
+// Cada item de lista.json: f = archivo, v = version, t = "v" si es video, d = dias en que se muestra (0=dom ... 6=sab; vacio = todos).
 // Escrito en JavaScript viejo (sin fetch ni flechas) para que ande en el navegador de las Samsung Signage.
 (function () {
-  var REVISAR_CADA = 2 * 60 * 1000;     // busca cambios cada 2 minutos
+  var REVISAR_CADA = 2 * 60 * 1000;       // busca cambios cada 2 minutos
   var RECARGAR_CADA = 6 * 60 * 60 * 1000; // recarga la página entera cada 6 horas (libera memoria)
+  var VIDEO_MAX = 90 * 1000;              // un video nunca ocupa más de 90 s (por si no avisa que terminó)
 
   function param(nombre) {
     var m = new RegExp("[?&]" + nombre + "=([^&]*)").exec(location.search);
@@ -31,12 +34,15 @@
   }
   var pantalla = param("p");
   var segundos = parseFloat(param("s")) || 8;
+  var liviana = param("r") === "1080";
 
-  var giro = parseInt(param("g"), 10) || 0; // &g=90, 180 o 270: gira la imagen si la tele quedó colgada distinta
+  var giro = parseInt(param("g"), 10) || 0; // &g=90, 180 o 270: gira si la tele quedó colgada distinta
   var capas = [document.getElementById("a"), document.getElementById("b")];
+  var video = document.getElementById("v");
+  var todas = [capas[0], capas[1], video];
   if (giro) {
-    for (var c = 0; c < 2; c++) {
-      var st = capas[c].style;
+    for (var c = 0; c < todas.length; c++) {
+      var st = todas[c].style;
       if (giro === 90 || giro === 270) {   // se intercambian ancho y alto para que ocupe toda la pantalla
         st.width = window.innerHeight + "px"; st.height = window.innerWidth + "px";
         st.left = (window.innerWidth - window.innerHeight) / 2 + "px";
@@ -46,7 +52,7 @@
     }
   }
   var visible = 0;
-  var lista = [];        // urls que están rotando
+  var lista = [];        // items {u: url, t: "v" o "", d: dias} que están rotando
   var firma = "";        // para saber si cambió algo
   var indice = 0;
   var reloj = null;
@@ -67,36 +73,71 @@
     var html = "<p>Falta elegir la pantalla en el link. Pantallas disponibles:</p><ul>";
     if (datos && datos.pantallas) {
       for (var k in datos.pantallas) {
-        html += '<li><a href="?p=' + k + '">?p=' + k + "</a> (" + datos.pantallas[k].length + " imágenes)</li>";
+        html += '<li><a href="?p=' + k + '">?p=' + k + "</a> (" + datos.pantallas[k].length + " archivos)</li>";
       }
     }
     div.innerHTML = html + "</ul>";
     div.style.display = "block";
   }
 
-  // Precarga todas las imágenes nuevas y recién ahí cambia la lista, así nunca queda en negro.
-  function precargar(urls, listo) {
-    var faltan = urls.length, ok = [];
+  function tocaHoy(item) {
+    return !item.d || item.d.indexOf(String(new Date().getDay())) >= 0;
+  }
+
+  // Precarga las imágenes nuevas y recién ahí cambia la lista, así nunca queda en negro.
+  // Los videos no se precargan enteros: se cargan cuando les toca.
+  function precargar(items, listo) {
+    var faltan = items.length, ok = [];
     if (!faltan) { listo(ok); return; }
-    for (var i = 0; i < urls.length; i++) {
-      (function (u, pos) {
+    function uno() { if (--faltan === 0) listo(ok); }
+    for (var i = 0; i < items.length; i++) {
+      (function (it, pos) {
+        if (it.t === "v") { ok[pos] = it; uno(); return; }
         var im = new Image();
-        im.onload = function () { ok[pos] = u; if (--faltan === 0) listo(ok); };
-        im.onerror = function () { if (--faltan === 0) listo(ok); };
-        im.src = u;
-      })(urls[i], i);
+        im.onload = function () { ok[pos] = it; uno(); };
+        im.onerror = uno;
+        im.src = it.u;
+      })(items[i], i);
     }
+  }
+
+  function programar(ms) {
+    if (reloj) clearTimeout(reloj);
+    reloj = setTimeout(siguiente, ms);
   }
 
   function siguiente() {
     if (!lista.length) return;
+    // busca el próximo item que corresponde a hoy (si ninguno, espera y vuelve a mirar)
+    var vueltas = 0;
     if (indice >= lista.length) indice = 0;
+    while (!tocaHoy(lista[indice])) {
+      indice = (indice + 1) % lista.length;
+      if (++vueltas > lista.length) { programar(60 * 1000); return; }
+    }
+    var it = lista[indice];
+    indice++;
+    if (it.t === "v") {
+      video.onended = null;
+      video.onerror = function () { siguiente(); };
+      if (video.getAttribute("src") !== it.u) video.src = it.u;
+      try { video.currentTime = 0; } catch (e) {}
+      var p = video.play();
+      if (p && p.catch) p.catch(function () { programar(500); });
+      video.onended = function () { siguiente(); };
+      video.className = "capa ver";
+      capas[visible].className = "capa";
+      programar(VIDEO_MAX);
+      return;
+    }
     var otra = 1 - visible;
-    capas[otra].src = lista[indice];
+    capas[otra].src = it.u;
     capas[otra].className = "capa ver";
     capas[visible].className = "capa";
+    if (video.className !== "capa") { video.className = "capa"; try { video.pause(); } catch (e) {} video.onended = null; }
     visible = otra;
-    indice++;
+    // si es la única placa de hoy no hace falta cambiar, pero se revisa igual cada vuelta
+    programar(segundos * 1000);
   }
 
   function actualizar() {
@@ -107,25 +148,25 @@
         return;
       }
       var archivos = datos.pantallas[pantalla];
-      var urls = [];
-      // &r=1080: imágenes livianas para TV box que se traban con 4K
-      var liviana = param("r") === "1080";
+      var items = [], claves = [];
       for (var i = 0; i < archivos.length; i++) {
-        var f = liviana ? archivos[i].f.replace(/^pantallas\//, "pantallas_1080/") : archivos[i].f;
-        urls.push(f + "?v=" + archivos[i].v);
+        var a = archivos[i];
+        // &r=1080: archivos livianos para TV box que se traban con 4K
+        var f = liviana ? a.f.replace(/^pantallas\//, "pantallas_1080/") : a.f;
+        var u = f + "?v=" + a.v;
+        items.push({ u: u, t: a.t || "", d: a.d || "" });
+        claves.push(u + "#" + (a.d || ""));
       }
-      var nueva = urls.join("|");
+      var nueva = claves.join("|");
       if (nueva === firma) return;
-      precargar(urls, function (cargadas) {
-        var limpias = [];
-        for (var j = 0; j < cargadas.length; j++) if (cargadas[j]) limpias.push(cargadas[j]);
-        if (!limpias.length) return;
+      precargar(items, function (cargados) {
+        var limpios = [];
+        for (var j = 0; j < cargados.length; j++) if (cargados[j]) limpios.push(cargados[j]);
+        if (!limpios.length) return;
         firma = nueva;
-        lista = limpias;
+        lista = limpios;
         indice = 0;
         siguiente();
-        if (reloj) clearInterval(reloj);
-        reloj = setInterval(siguiente, segundos * 1000);
       });
     });
   }

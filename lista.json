@@ -1,7 +1,11 @@
 {
-    "generado":  "2026-12-14 21:28",
+    "generado":  "2026-12-15 01:38",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
+                                                {
+                                                    "f":  "pantallas/1_pollo_por_cajon/00_jueves_de_carne__jue.jpg",
+                                                    "v":  "fea98380"
+                                                },
                                                 {
                                                     "f":  "pantallas/1_pollo_por_cajon/01_cajon.jpg",
                                                     "v":  "ae48da31"
@@ -9,24 +13,28 @@
                                             ],
                       "2_cerdo_y_menudencias":  [
                                                     {
-                                                        "f":  "pantallas/2_cerdo_y_menudencias/01_cerdo_1de3.jpg",
-                                                        "v":  "9fe6ceb2"
+                                                        "f":  "pantallas/2_cerdo_y_menudencias/01_chorizos_1de3.jpg",
+                                                        "v":  "a5981ba3"
                                                     },
                                                     {
-                                                        "f":  "pantallas/2_cerdo_y_menudencias/02_cerdo_2de3.jpg",
-                                                        "v":  "9a0f9be8"
+                                                        "f":  "pantallas/2_cerdo_y_menudencias/02_chorizos_2de3.jpg",
+                                                        "v":  "872ee8e4"
                                                     },
                                                     {
-                                                        "f":  "pantallas/2_cerdo_y_menudencias/03_cerdo_3de3.jpg",
-                                                        "v":  "6539f962"
+                                                        "f":  "pantallas/2_cerdo_y_menudencias/03_chorizos_3de3.jpg",
+                                                        "v":  "0a98e71c"
                                                     },
                                                     {
-                                                        "f":  "pantallas/2_cerdo_y_menudencias/04_menudencias_1de2.jpg",
-                                                        "v":  "10d1ab7f"
+                                                        "f":  "pantallas/2_cerdo_y_menudencias/04_rellenos_1de3.jpg",
+                                                        "v":  "90ea2480"
                                                     },
                                                     {
-                                                        "f":  "pantallas/2_cerdo_y_menudencias/05_menudencias_2de2.jpg",
-                                                        "v":  "8f95e723"
+                                                        "f":  "pantallas/2_cerdo_y_menudencias/05_rellenos_2de3.jpg",
+                                                        "v":  "befdd0ac"
+                                                    },
+                                                    {
+                                                        "f":  "pantallas/2_cerdo_y_menudencias/06_rellenos_3de3.jpg",
+                                                        "v":  "b6cb21a6"
                                                     }
                                                 ],
                       "3_pollo_y_milanesas":  [
@@ -57,31 +65,31 @@
                                               ],
                       "4_chorizos_y_rellenos":  [
                                                     {
-                                                        "f":  "pantallas/4_chorizos_y_rellenos/01_chorizos_1de3.jpg",
-                                                        "v":  "a5981ba3"
+                                                        "f":  "pantallas/4_chorizos_y_rellenos/01_cerdo_1de3.jpg",
+                                                        "v":  "9fe6ceb2"
                                                     },
                                                     {
-                                                        "f":  "pantallas/4_chorizos_y_rellenos/02_chorizos_2de3.jpg",
-                                                        "v":  "872ee8e4"
+                                                        "f":  "pantallas/4_chorizos_y_rellenos/02_cerdo_2de3.jpg",
+                                                        "v":  "9a0f9be8"
                                                     },
                                                     {
-                                                        "f":  "pantallas/4_chorizos_y_rellenos/03_chorizos_3de3.jpg",
-                                                        "v":  "0a98e71c"
+                                                        "f":  "pantallas/4_chorizos_y_rellenos/03_cerdo_3de3.jpg",
+                                                        "v":  "6539f962"
                                                     },
                                                     {
-                                                        "f":  "pantallas/4_chorizos_y_rellenos/04_rellenos_1de3.jpg",
-                                                        "v":  "90ea2480"
+                                                        "f":  "pantallas/4_chorizos_y_rellenos/04_menudencias_1de2.jpg",
+                                                        "v":  "10d1ab7f"
                                                     },
                                                     {
-                                                        "f":  "pantallas/4_chorizos_y_rellenos/05_rellenos_2de3.jpg",
-                                                        "v":  "befdd0ac"
-                                                    },
-                                                    {
-                                                        "f":  "pantallas/4_chorizos_y_rellenos/06_rellenos_3de3.jpg",
-                                                        "v":  "b6cb21a6"
+                                                        "f":  "pantallas/4_chorizos_y_rellenos/05_menudencias_2de2.jpg",
+                                                        "v":  "8f95e723"
                                                     }
                                                 ],
                       "7_ofertas_y_parrilla":  [
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_jueves_de_carne__jue.jpg",
+                                                       "v":  "fea98380"
+                                                   },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/00_oferta_aguja.jpg",
                                                        "v":  "aaaa7e77"
@@ -271,11 +279,19 @@
                                        ],
                       "c2_7_por_cajon":  [
                                              {
+                                                 "f":  "pantallas/c2_7_por_cajon/00_jueves_de_carne__jue.jpg",
+                                                 "v":  "fea98380"
+                                             },
+                                             {
                                                  "f":  "pantallas/c2_7_por_cajon/01_cajon.jpg",
                                                  "v":  "ae48da31"
                                              }
                                          ],
                       "c2_entrada":  [
+                                         {
+                                             "f":  "pantallas/c2_entrada/00_jueves_de_carne__jue.jpg",
+                                             "v":  "eece7cd2"
+                                         },
                                          {
                                              "f":  "pantallas/c2_entrada/00_oferta_aguja.jpg",
                                              "v":  "5edb6ec4"
@@ -285,7 +301,7 @@
                                              "v":  "41df78ef"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/03_horario_verano.jpg",
+                                             "f":  "pantallas/c2_entrada/03_horario_verano__lun-mar-mie-vie-sab-dom.jpg",
                                              "v":  "37b980c9"
                                          },
                                          {

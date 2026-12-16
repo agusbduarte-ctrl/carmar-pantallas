@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-15 11:23",
+    "generado":  "2026-12-16 09:29",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -299,6 +299,10 @@
                                          {
                                              "f":  "pantallas/c2_entrada/00_oferta_aguja.jpg",
                                              "v":  "5edb6ec4"
+                                         },
+                                         {
+                                             "f":  "pantallas/c2_entrada/00_oferta_cajas_navidad.jpg",
+                                             "v":  "555852f4"
                                          },
                                          {
                                              "f":  "pantallas/c2_entrada/00_oferta_gaseosas.jpg",

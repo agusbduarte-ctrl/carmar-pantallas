@@ -1,12 +1,7 @@
 {
-    "generado":  "2026-12-17 08:13",
+    "generado":  "2026-12-17 10:54",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
-                                                {
-                                                    "f":  "pantallas/1_pollo_por_cajon/00_jueves_de_carne__jue.jpg",
-                                                    "v":  "fea98380",
-                                                    "d":  "4"
-                                                },
                                                 {
                                                     "f":  "pantallas/1_pollo_por_cajon/01_cajon.jpg",
                                                     "v":  "ae48da31"
@@ -279,11 +274,6 @@
                                            }
                                        ],
                       "c2_7_por_cajon":  [
-                                             {
-                                                 "f":  "pantallas/c2_7_por_cajon/00_jueves_de_carne__jue.jpg",
-                                                 "v":  "fea98380",
-                                                 "d":  "4"
-                                             },
                                              {
                                                  "f":  "pantallas/c2_7_por_cajon/01_cajon.jpg",
                                                  "v":  "ae48da31"

@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-17 12:11",
+    "generado":  "2026-12-17 12:15",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -324,28 +324,24 @@
                                      ],
                       "c2_f1_quesos":  [
                                            {
-                                               "f":  "pantallas/c2_f1_quesos/02_quesos_negro.jpg",
-                                               "v":  "766e1a47"
+                                               "f":  "pantallas/c2_f1_quesos/01_quesos_verde.jpg",
+                                               "v":  "60eb1659"
                                            }
                                        ],
                       "c2_f2_ofertas":  [
                                             {
-                                                "f":  "pantallas/c2_f2_ofertas/01_tuya.jpg",
-                                                "v":  "41b0e94d"
+                                                "f":  "pantallas/c2_f2_ofertas/01_frutos_secos_rojo.jpg",
+                                                "v":  "c2c1c87f"
                                             },
                                             {
-                                                "f":  "pantallas/c2_f2_ofertas/02_horario_verano.jpg",
-                                                "v":  "eeff63cd"
-                                            },
-                                            {
-                                                "f":  "pantallas/c2_f2_ofertas/03_seguinos.jpg",
-                                                "v":  "6cfc1465"
+                                                "f":  "pantallas/c2_f2_ofertas/02_combos_pizzas_rojo.jpg",
+                                                "v":  "4675c835"
                                             }
                                         ],
                       "c2_f3_fiambres":  [
                                              {
-                                                 "f":  "pantallas/c2_f3_fiambres/02_fiambres_negro.jpg",
-                                                 "v":  "0fc9825f"
+                                                 "f":  "pantallas/c2_f3_fiambres/01_fiambres_negro.jpg",
+                                                 "v":  "f3b1b3ac"
                                              }
                                          ]
                   }

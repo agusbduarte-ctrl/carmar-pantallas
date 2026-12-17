@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-17 11:57",
+    "generado":  "2026-12-17 12:11",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -279,10 +279,6 @@
                                            {
                                                "f":  "pantallas/c2_6_ofertas/02_tuya.jpg",
                                                "v":  "41b0e94d"
-                                           },
-                                           {
-                                               "f":  "pantallas/c2_6_ofertas/03_seguinos.jpg",
-                                               "v":  "6cfc1465"
                                            }
                                        ],
                       "c2_7_por_cajon":  [

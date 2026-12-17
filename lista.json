@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-17 11:53",
+    "generado":  "2026-12-17 11:57",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -328,24 +328,8 @@
                                      ],
                       "c2_f1_quesos":  [
                                            {
-                                               "f":  "pantallas/c2_f1_quesos/01_quesos_rojo.jpg",
-                                               "v":  "e1ee229c"
-                                           },
-                                           {
                                                "f":  "pantallas/c2_f1_quesos/02_quesos_negro.jpg",
                                                "v":  "766e1a47"
-                                           },
-                                           {
-                                               "f":  "pantallas/c2_f1_quesos/10_tuya.jpg",
-                                               "v":  "41b0e94d"
-                                           },
-                                           {
-                                               "f":  "pantallas/c2_f1_quesos/11_horario_verano.jpg",
-                                               "v":  "eeff63cd"
-                                           },
-                                           {
-                                               "f":  "pantallas/c2_f1_quesos/12_seguinos.jpg",
-                                               "v":  "6cfc1465"
                                            }
                                        ],
                       "c2_f2_ofertas":  [
@@ -364,24 +348,8 @@
                                         ],
                       "c2_f3_fiambres":  [
                                              {
-                                                 "f":  "pantallas/c2_f3_fiambres/01_fiambres_rojo.jpg",
-                                                 "v":  "a321a5dd"
-                                             },
-                                             {
                                                  "f":  "pantallas/c2_f3_fiambres/02_fiambres_negro.jpg",
                                                  "v":  "0fc9825f"
-                                             },
-                                             {
-                                                 "f":  "pantallas/c2_f3_fiambres/10_tuya.jpg",
-                                                 "v":  "41b0e94d"
-                                             },
-                                             {
-                                                 "f":  "pantallas/c2_f3_fiambres/11_horario_verano.jpg",
-                                                 "v":  "eeff63cd"
-                                             },
-                                             {
-                                                 "f":  "pantallas/c2_f3_fiambres/12_seguinos.jpg",
-                                                 "v":  "6cfc1465"
                                              }
                                          ]
                   }

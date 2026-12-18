@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-18 17:59",
+    "generado":  "2026-12-18 18:00",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -274,11 +274,6 @@
                                          {
                                              "f":  "pantallas/c2_entrada/00_oferta_cajas_navidad.jpg",
                                              "v":  "555852f4"
-                                         },
-                                         {
-                                             "f":  "pantallas/c2_entrada/03_horario_verano__lun-mar-mie-vie-sab-dom.jpg",
-                                             "v":  "37b980c9",
-                                             "d":  "123560"
                                          },
                                          {
                                              "f":  "pantallas/c2_entrada/04_seguinos.jpg",

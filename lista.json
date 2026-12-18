@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-18 19:14",
+    "generado":  "2026-12-18 19:51",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -83,8 +83,13 @@
                                                 ],
                       "7_ofertas_y_parrilla":  [
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_oferta_carniceria__lun-mar-mie-vie-sab-dom.jpg",
-                                                       "v":  "67ecba8e",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_0_oferta_carniceria_1de2__lun-mar-mie-vie-sab-dom.jpg",
+                                                       "v":  "1bf328e3",
+                                                       "d":  "123560"
+                                                   },
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_0_oferta_carniceria_2de2__lun-mar-mie-vie-sab-dom.jpg",
+                                                       "v":  "a89afbc3",
                                                        "d":  "123560"
                                                    },
                                                    {
@@ -246,8 +251,13 @@
                                                    ],
                       "c2_6_ofertas":  [
                                            {
-                                               "f":  "pantallas/c2_6_ofertas/00_oferta_carniceria__lun-mar-mie-vie-sab-dom.jpg",
-                                               "v":  "67ecba8e",
+                                               "f":  "pantallas/c2_6_ofertas/00_0_oferta_carniceria_1de2__lun-mar-mie-vie-sab-dom.jpg",
+                                               "v":  "1bf328e3",
+                                               "d":  "123560"
+                                           },
+                                           {
+                                               "f":  "pantallas/c2_6_ofertas/00_0_oferta_carniceria_2de2__lun-mar-mie-vie-sab-dom.jpg",
+                                               "v":  "a89afbc3",
                                                "d":  "123560"
                                            },
                                            {
@@ -263,8 +273,13 @@
                                          ],
                       "c2_entrada":  [
                                          {
-                                             "f":  "pantallas/c2_entrada/00_0_oferta_carniceria__lun-mar-mie-vie-sab-dom.jpg",
-                                             "v":  "973dc9a4",
+                                             "f":  "pantallas/c2_entrada/00_0_oferta_carniceria_1de2__lun-mar-mie-vie-sab-dom.jpg",
+                                             "v":  "102c08fe",
+                                             "d":  "123560"
+                                         },
+                                         {
+                                             "f":  "pantallas/c2_entrada/00_0_oferta_carniceria_2de2__lun-mar-mie-vie-sab-dom.jpg",
+                                             "v":  "cb882700",
                                              "d":  "123560"
                                          },
                                          {

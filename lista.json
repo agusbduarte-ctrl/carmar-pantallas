@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-21 11:42",
+    "generado":  "2026-12-21 11:47",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -277,6 +277,14 @@
                                              "f":  "pantallas/c2_entrada/00_0_oferta_carniceria_2de2__lun-mar-mie-vie-sab-dom.jpg",
                                              "v":  "585ba72a",
                                              "d":  "123560"
+                                         },
+                                         {
+                                             "f":  "pantallas/c2_entrada/00_1_horario_fiestas.jpg",
+                                             "v":  "9a8cf21e"
+                                         },
+                                         {
+                                             "f":  "pantallas/c2_entrada/00_2_oferta_despensa.jpg",
+                                             "v":  "353b4c8a"
                                          },
                                          {
                                              "f":  "pantallas/c2_entrada/00_oferta_cajas_navidad.jpg",

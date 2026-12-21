@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-21 12:09",
+    "generado":  "2026-12-21 12:28",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -287,8 +287,12 @@
                                              "v":  "353b4c8a"
                                          },
                                          {
+                                             "f":  "pantallas/c2_entrada/00_3_promos_fernet_gancia.jpg",
+                                             "v":  "5bad95bf"
+                                         },
+                                         {
                                              "f":  "pantallas/c2_entrada/00_oferta_cajas_navidad.jpg",
-                                             "v":  "67bb932e"
+                                             "v":  "466c7269"
                                          }
                                      ],
                       "c2_f1_quesos":  [

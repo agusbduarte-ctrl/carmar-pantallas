@@ -1,10 +1,10 @@
 {
-    "generado":  "2026-12-20 08:38",
+    "generado":  "2026-12-21 11:42",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
                                                     "f":  "pantallas/1_pollo_por_cajon/01_cajon.jpg",
-                                                    "v":  "ae48da31"
+                                                    "v":  "c3d8b803"
                                                 }
                                             ],
                       "2_cerdo_y_menudencias":  [
@@ -36,7 +36,7 @@
                       "3_pollo_y_milanesas":  [
                                                   {
                                                       "f":  "pantallas/3_pollo_y_milanesas/01_pollo_1de2.jpg",
-                                                      "v":  "51f9eccd"
+                                                      "v":  "16a88e88"
                                                   },
                                                   {
                                                       "f":  "pantallas/3_pollo_y_milanesas/02_pollo_2de2.jpg",
@@ -204,7 +204,7 @@
                       "c2_4_pollo_y_milanesas":  [
                                                      {
                                                          "f":  "pantallas/c2_4_pollo_y_milanesas/01_pollo_1de2.jpg",
-                                                         "v":  "51f9eccd"
+                                                         "v":  "16a88e88"
                                                      },
                                                      {
                                                          "f":  "pantallas/c2_4_pollo_y_milanesas/02_pollo_2de2.jpg",
@@ -264,7 +264,7 @@
                       "c2_7_por_cajon":  [
                                              {
                                                  "f":  "pantallas/c2_7_por_cajon/01_cajon.jpg",
-                                                 "v":  "ae48da31"
+                                                 "v":  "c3d8b803"
                                              }
                                          ],
                       "c2_entrada":  [

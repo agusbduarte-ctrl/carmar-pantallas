@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-21 12:30",
+    "generado":  "2026-12-22 09:07",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -281,10 +281,6 @@
                                              "f":  "pantallas/c2_entrada/00_0_oferta_carniceria_2de2__lun-mar-mie-vie-sab-dom.jpg",
                                              "v":  "585ba72a",
                                              "d":  "123560"
-                                         },
-                                         {
-                                             "f":  "pantallas/c2_entrada/00_2_oferta_despensa.jpg",
-                                             "v":  "353b4c8a"
                                          },
                                          {
                                              "f":  "pantallas/c2_entrada/00_3_promos_fernet_gancia.jpg",

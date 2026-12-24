@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-24 08:27",
+    "generado":  "2026-12-24 08:29",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -82,6 +82,11 @@
                                                     }
                                                 ],
                       "7_ofertas_y_parrilla":  [
+                                                   {
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_jueves_de_carne__jue.jpg",
+                                                       "v":  "fea98380",
+                                                       "d":  "4"
+                                                   },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/02_parrilla_1de3.jpg",
                                                        "v":  "0e5413d0"
@@ -237,6 +242,11 @@
                                                    ],
                       "c2_6_ofertas":  [
                                            {
+                                               "f":  "pantallas/c2_6_ofertas/00_jueves_de_carne__jue.jpg",
+                                               "v":  "fea98380",
+                                               "d":  "4"
+                                           },
+                                           {
                                                "f":  "pantallas/c2_6_ofertas/02_tuya.jpg",
                                                "v":  "41b0e94d"
                                            }
@@ -253,12 +263,9 @@
                                              "v":  "9a8cf21e"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/00_3_promos_fernet_gancia.jpg",
-                                             "v":  "64ee2198"
-                                         },
-                                         {
-                                             "f":  "pantallas/c2_entrada/00_oferta_cajas_navidad.jpg",
-                                             "v":  "466c7269"
+                                             "f":  "pantallas/c2_entrada/00_jueves_de_carne__jue.jpg",
+                                             "v":  "eece7cd2",
+                                             "d":  "4"
                                          }
                                      ],
                       "c2_f1_quesos":  [

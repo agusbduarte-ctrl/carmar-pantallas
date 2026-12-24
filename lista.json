@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-24 08:29",
+    "generado":  "2026-12-24 09:06",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -83,8 +83,8 @@
                                                 ],
                       "7_ofertas_y_parrilla":  [
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_jueves_de_carne__jue.jpg",
-                                                       "v":  "fea98380",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_jueves_navidad__jue.jpg",
+                                                       "v":  "c1f88cab",
                                                        "d":  "4"
                                                    },
                                                    {
@@ -242,8 +242,8 @@
                                                    ],
                       "c2_6_ofertas":  [
                                            {
-                                               "f":  "pantallas/c2_6_ofertas/00_jueves_de_carne__jue.jpg",
-                                               "v":  "fea98380",
+                                               "f":  "pantallas/c2_6_ofertas/00_jueves_navidad__jue.jpg",
+                                               "v":  "c1f88cab",
                                                "d":  "4"
                                            },
                                            {
@@ -263,8 +263,13 @@
                                              "v":  "9a8cf21e"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/00_jueves_de_carne__jue.jpg",
-                                             "v":  "eece7cd2",
+                                             "f":  "pantallas/c2_entrada/00_jueves_navidad__jue.jpg",
+                                             "v":  "518a2f7b",
+                                             "d":  "4"
+                                         },
+                                         {
+                                             "f":  "pantallas/c2_entrada/00_saludo_navidad__jue.jpg",
+                                             "v":  "f1f06978",
                                              "d":  "4"
                                          }
                                      ],

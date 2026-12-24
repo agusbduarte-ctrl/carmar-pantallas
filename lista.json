@@ -1,10 +1,10 @@
 {
-    "generado":  "2026-12-24 11:52",
+    "generado":  "2026-12-24 11:59",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
                                                     "f":  "pantallas/1_pollo_por_cajon/01_cajon.jpg",
-                                                    "v":  "c3d8b803"
+                                                    "v":  "e63747be"
                                                 }
                                             ],
                       "2_cerdo_y_menudencias":  [
@@ -254,7 +254,7 @@
                       "c2_7_por_cajon":  [
                                              {
                                                  "f":  "pantallas/c2_7_por_cajon/01_cajon.jpg",
-                                                 "v":  "c3d8b803"
+                                                 "v":  "e63747be"
                                              }
                                          ],
                       "c2_entrada":  [

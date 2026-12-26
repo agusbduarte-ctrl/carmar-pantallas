@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-24 11:59",
+    "generado":  "2026-12-26 10:30",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -82,11 +82,6 @@
                                                     }
                                                 ],
                       "7_ofertas_y_parrilla":  [
-                                                   {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_jueves_navidad__jue.jpg",
-                                                       "v":  "c1f88cab",
-                                                       "d":  "4"
-                                                   },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/02_parrilla_1de3.jpg",
                                                        "v":  "0e5413d0"
@@ -242,11 +237,6 @@
                                                    ],
                       "c2_6_ofertas":  [
                                            {
-                                               "f":  "pantallas/c2_6_ofertas/00_jueves_navidad__jue.jpg",
-                                               "v":  "c1f88cab",
-                                               "d":  "4"
-                                           },
-                                           {
                                                "f":  "pantallas/c2_6_ofertas/02_tuya.jpg",
                                                "v":  "41b0e94d"
                                            }
@@ -259,18 +249,16 @@
                                          ],
                       "c2_entrada":  [
                                          {
-                                             "f":  "pantallas/c2_entrada/00_0_horario_fiestas_navidad.jpg",
-                                             "v":  "0cbd3762"
+                                             "f":  "pantallas/c2_entrada/00_0_horario_fin_de_anio.jpg",
+                                             "v":  "0b83c71b"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/00_jueves_navidad__jue.jpg",
-                                             "v":  "518a2f7b",
-                                             "d":  "4"
+                                             "f":  "pantallas/c2_entrada/03_tuya.jpg",
+                                             "v":  "ce4e5cf6"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/00_saludo_navidad__jue.jpg",
-                                             "v":  "f1f06978",
-                                             "d":  "4"
+                                             "f":  "pantallas/c2_entrada/04_seguinos.jpg",
+                                             "v":  "db194078"
                                          }
                                      ],
                       "c2_f1_quesos":  [

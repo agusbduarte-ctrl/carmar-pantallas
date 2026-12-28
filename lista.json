@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-28 18:25",
+    "generado":  "2026-12-28 20:45",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -265,12 +265,17 @@
                                          ],
                       "c2_entrada":  [
                                          {
-                                             "f":  "pantallas/c2_entrada/01_sorteo_changuito.jpg",
-                                             "v":  "feba6eec"
+                                             "f":  "pantallas/c2_entrada/01_sorteo_video.mp4",
+                                             "v":  "5c391689",
+                                             "t":  "v"
                                          },
                                          {
-                                             "f":  "pantallas/c2_entrada/02_sorteo_con_logo.jpg",
-                                             "v":  "d232daab"
+                                             "f":  "pantallas/c2_entrada/02_sorteo_final.jpg",
+                                             "v":  "3c8df2bf"
+                                         },
+                                         {
+                                             "f":  "pantallas/c2_entrada/03_horario_fin_de_anio.jpg",
+                                             "v":  "0b83c71b"
                                          }
                                      ],
                       "c2_f1_quesos":  [

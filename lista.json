@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-28 20:45",
+    "generado":  "2026-12-28 20:52",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -264,6 +264,11 @@
                                              }
                                          ],
                       "c2_entrada":  [
+                                         {
+                                             "f":  "pantallas/c2_entrada/00_ofertas_que_cocino_hoy.mp4",
+                                             "v":  "62490741",
+                                             "t":  "v"
+                                         },
                                          {
                                              "f":  "pantallas/c2_entrada/01_sorteo_video.mp4",
                                              "v":  "5c391689",

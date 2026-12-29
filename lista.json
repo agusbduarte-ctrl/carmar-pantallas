@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-29 11:45",
+    "generado":  "2026-12-29 11:52",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -43,20 +43,16 @@
                                                       "v":  "e9a5829e"
                                                   },
                                                   {
-                                                      "f":  "pantallas/3_pollo_y_milanesas/03_milanesas_1de4.jpg",
-                                                      "v":  "703861c5"
+                                                      "f":  "pantallas/3_pollo_y_milanesas/03_milanesas_1de3.jpg",
+                                                      "v":  "32cb46e6"
                                                   },
                                                   {
-                                                      "f":  "pantallas/3_pollo_y_milanesas/04_milanesas_2de4.jpg",
-                                                      "v":  "38120310"
+                                                      "f":  "pantallas/3_pollo_y_milanesas/04_milanesas_2de3.jpg",
+                                                      "v":  "74692e07"
                                                   },
                                                   {
-                                                      "f":  "pantallas/3_pollo_y_milanesas/05_milanesas_3de4.jpg",
-                                                      "v":  "8ef66108"
-                                                  },
-                                                  {
-                                                      "f":  "pantallas/3_pollo_y_milanesas/06_milanesas_4de4.jpg",
-                                                      "v":  "35840851"
+                                                      "f":  "pantallas/3_pollo_y_milanesas/05_milanesas_3de3.jpg",
+                                                      "v":  "857d3c92"
                                                   }
                                               ],
                       "4_chorizos_y_rellenos":  [
@@ -209,20 +205,16 @@
                                                          "v":  "e9a5829e"
                                                      },
                                                      {
-                                                         "f":  "pantallas/c2_4_pollo_y_milanesas/03_milanesas_1de4.jpg",
-                                                         "v":  "703861c5"
+                                                         "f":  "pantallas/c2_4_pollo_y_milanesas/03_milanesas_1de3.jpg",
+                                                         "v":  "32cb46e6"
                                                      },
                                                      {
-                                                         "f":  "pantallas/c2_4_pollo_y_milanesas/04_milanesas_2de4.jpg",
-                                                         "v":  "38120310"
+                                                         "f":  "pantallas/c2_4_pollo_y_milanesas/04_milanesas_2de3.jpg",
+                                                         "v":  "74692e07"
                                                      },
                                                      {
-                                                         "f":  "pantallas/c2_4_pollo_y_milanesas/05_milanesas_3de4.jpg",
-                                                         "v":  "8ef66108"
-                                                     },
-                                                     {
-                                                         "f":  "pantallas/c2_4_pollo_y_milanesas/06_milanesas_4de4.jpg",
-                                                         "v":  "35840851"
+                                                         "f":  "pantallas/c2_4_pollo_y_milanesas/05_milanesas_3de3.jpg",
+                                                         "v":  "857d3c92"
                                                      }
                                                  ],
                       "c2_5_chorizos_y_rellenos":  [

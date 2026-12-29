@@ -1,5 +1,5 @@
 {
-    "generado":  "2026-12-29 12:00",
+    "generado":  "2026-12-29 12:44",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -257,8 +257,20 @@
                                          ],
                       "c2_entrada":  [
                                          {
-                                             "f":  "pantallas/c2_entrada/02_sorteo_final.jpg",
-                                             "v":  "3c8df2bf"
+                                             "f":  "pantallas/c2_entrada/00_0_oferta_carniceria_1de2.jpg",
+                                             "v":  "bb7cd320"
+                                         },
+                                         {
+                                             "f":  "pantallas/c2_entrada/00_0_oferta_carniceria_2de2.jpg",
+                                             "v":  "0efe4949"
+                                         },
+                                         {
+                                             "f":  "pantallas/c2_entrada/01_horario_fin_de_anio.jpg",
+                                             "v":  "0b83c71b"
+                                         },
+                                         {
+                                             "f":  "pantallas/c2_entrada/04_seguinos.jpg",
+                                             "v":  "db194078"
                                          }
                                      ],
                       "c2_f1_quesos":  [

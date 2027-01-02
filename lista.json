@@ -1,5 +1,5 @@
 {
-    "generado":  "2027-01-02 12:32",
+    "generado":  "2027-01-02 12:38",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -234,7 +234,7 @@
                       "c2_6_ofertas":  [
                                            {
                                                "f":  "pantallas/c2_6_ofertas/00_oferta_costilla.jpg",
-                                               "v":  "089a4df1"
+                                               "v":  "a81a0014"
                                            },
                                            {
                                                "f":  "pantallas/c2_6_ofertas/01_oferta_chorizo.jpg",
@@ -254,7 +254,7 @@
                       "c2_entrada":  [
                                          {
                                              "f":  "pantallas/c2_entrada/00_oferta_costilla.jpg",
-                                             "v":  "c55fc5fa"
+                                             "v":  "eb06d97d"
                                          },
                                          {
                                              "f":  "pantallas/c2_entrada/01_oferta_chorizo.jpg",

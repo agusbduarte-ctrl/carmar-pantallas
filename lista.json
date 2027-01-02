@@ -1,5 +1,5 @@
 {
-    "generado":  "2027-01-02 08:55",
+    "generado":  "2027-01-02 12:32",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -79,50 +79,50 @@
                                                 ],
                       "7_ofertas_y_parrilla":  [
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_oferta_osobuco_chorizo.jpg",
-                                                       "v":  "bd7c85e4"
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/01_oferta_chorizo.jpg",
+                                                       "v":  "8900e355"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/02_parrilla_1de3.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/01_parrilla_1de3.jpg",
                                                        "v":  "0e5413d0"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/03_parrilla_2de3.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/02_parrilla_2de3.jpg",
                                                        "v":  "280ab795"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/04_parrilla_3de3.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/03_parrilla_3de3.jpg",
                                                        "v":  "0e244292"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/05_premium_1de2.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/04_premium_1de2.jpg",
                                                        "v":  "ed490e7b"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/06_premium_2de2.jpg",
-                                                       "v":  "83e3e44c"
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/05_premium_2de2.jpg",
+                                                       "v":  "d3bcf7a0"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/07_tuya.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/06_tuya.jpg",
                                                        "v":  "41b0e94d"
                                                    },
                                                    {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/08_seguinos.jpg",
+                                                       "f":  "pantallas/7_ofertas_y_parrilla/07_seguinos.jpg",
                                                        "v":  "6cfc1465"
                                                    }
                                                ],
                       "8_ternera_y_mayor":  [
                                                 {
                                                     "f":  "pantallas/8_ternera_y_mayor/01_ternera_1de4.jpg",
-                                                    "v":  "ba581c31"
+                                                    "v":  "47f51a75"
                                                 },
                                                 {
                                                     "f":  "pantallas/8_ternera_y_mayor/02_ternera_2de4.jpg",
-                                                    "v":  "e07b7ed4"
+                                                    "v":  "990ad5f9"
                                                 },
                                                 {
                                                     "f":  "pantallas/8_ternera_y_mayor/03_ternera_3de4.jpg",
-                                                    "v":  "46df9e27"
+                                                    "v":  "1db0c3bd"
                                                 },
                                                 {
                                                     "f":  "pantallas/8_ternera_y_mayor/04_ternera_4de4.jpg",
@@ -148,21 +148,21 @@
                                                       },
                                                       {
                                                           "f":  "pantallas/c2_1_parrilla_y_premium/05_premium_2de2.jpg",
-                                                          "v":  "83e3e44c"
+                                                          "v":  "d3bcf7a0"
                                                       }
                                                   ],
                       "c2_2_ternera_y_mayor":  [
                                                    {
                                                        "f":  "pantallas/c2_2_ternera_y_mayor/01_ternera_1de4.jpg",
-                                                       "v":  "ba581c31"
+                                                       "v":  "47f51a75"
                                                    },
                                                    {
                                                        "f":  "pantallas/c2_2_ternera_y_mayor/02_ternera_2de4.jpg",
-                                                       "v":  "e07b7ed4"
+                                                       "v":  "990ad5f9"
                                                    },
                                                    {
                                                        "f":  "pantallas/c2_2_ternera_y_mayor/03_ternera_3de4.jpg",
-                                                       "v":  "46df9e27"
+                                                       "v":  "1db0c3bd"
                                                    },
                                                    {
                                                        "f":  "pantallas/c2_2_ternera_y_mayor/04_ternera_4de4.jpg",
@@ -233,8 +233,12 @@
                                                    ],
                       "c2_6_ofertas":  [
                                            {
-                                               "f":  "pantallas/c2_6_ofertas/00_oferta_osobuco_chorizo.jpg",
-                                               "v":  "bd7c85e4"
+                                               "f":  "pantallas/c2_6_ofertas/00_oferta_costilla.jpg",
+                                               "v":  "089a4df1"
+                                           },
+                                           {
+                                               "f":  "pantallas/c2_6_ofertas/01_oferta_chorizo.jpg",
+                                               "v":  "8900e355"
                                            },
                                            {
                                                "f":  "pantallas/c2_6_ofertas/02_tuya.jpg",
@@ -249,8 +253,12 @@
                                          ],
                       "c2_entrada":  [
                                          {
-                                             "f":  "pantallas/c2_entrada/00_oferta_osobuco_chorizo.jpg",
-                                             "v":  "0039a8d8"
+                                             "f":  "pantallas/c2_entrada/00_oferta_costilla.jpg",
+                                             "v":  "c55fc5fa"
+                                         },
+                                         {
+                                             "f":  "pantallas/c2_entrada/01_oferta_chorizo.jpg",
+                                             "v":  "7fffd393"
                                          },
                                          {
                                              "f":  "pantallas/c2_entrada/03_tuya.jpg",

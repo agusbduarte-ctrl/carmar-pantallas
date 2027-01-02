@@ -1,5 +1,5 @@
 {
-    "generado":  "2027-01-02 08:52",
+    "generado":  "2027-01-02 08:55",
     "pantallas":  {
                       "1_pollo_por_cajon":  [
                                                 {
@@ -78,11 +78,6 @@
                                                     }
                                                 ],
                       "7_ofertas_y_parrilla":  [
-                                                   {
-                                                       "f":  "pantallas/7_ofertas_y_parrilla/00_jueves_de_carne__jue.jpg",
-                                                       "v":  "fea98380",
-                                                       "d":  "4"
-                                                   },
                                                    {
                                                        "f":  "pantallas/7_ofertas_y_parrilla/00_oferta_osobuco_chorizo.jpg",
                                                        "v":  "bd7c85e4"
@@ -238,11 +233,6 @@
                                                    ],
                       "c2_6_ofertas":  [
                                            {
-                                               "f":  "pantallas/c2_6_ofertas/00_jueves_de_carne__jue.jpg",
-                                               "v":  "fea98380",
-                                               "d":  "4"
-                                           },
-                                           {
                                                "f":  "pantallas/c2_6_ofertas/00_oferta_osobuco_chorizo.jpg",
                                                "v":  "bd7c85e4"
                                            },
@@ -258,11 +248,6 @@
                                              }
                                          ],
                       "c2_entrada":  [
-                                         {
-                                             "f":  "pantallas/c2_entrada/00_jueves_de_carne__jue.jpg",
-                                             "v":  "eece7cd2",
-                                             "d":  "4"
-                                         },
                                          {
                                              "f":  "pantallas/c2_entrada/00_oferta_osobuco_chorizo.jpg",
                                              "v":  "0039a8d8"
